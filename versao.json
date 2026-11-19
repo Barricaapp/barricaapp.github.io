@@ -1,7 +1,7 @@
 {
-  "manutencao": { "ativa": true, "exceto_a_partir_de": { "ios": "1.99", "android": "1.99.0" } },
-  "backend": "oregon",
+  "manutencao": { "ativa": false },
+  "backend": "sao-paulo",
   "backend_excecao": "sao-paulo",
-  "ios": { "min": "1.32", "disponivel": "1.32" },
-  "android": { "min": "1.32.0", "disponivel": "1.32.0" }
+  "ios": { "min": "1.34", "disponivel": "1.34" },
+  "android": { "min": "1.34.0", "disponivel": "1.34.0" }
 }
